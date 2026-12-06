@@ -1,9 +1,8 @@
 
-
 # EXP 5: Comparing Prompting Techniques Through Engineering Problem-Solving Scenarios
-
-# Aim:To compare different prompting techniques and evaluate their effectiveness in solving real-world engineering problems by using a problem selected from a student's 3rd-year or final-year project work. 
-
+# NAME: PRIYANKA S
+# REG:212224040255
+# DATE: 06-12-2026
 ### AI Tools Required: 
 chatgpt
 
