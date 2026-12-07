@@ -1,7 +1,7 @@
 
 # EXP 5: Comparing Prompting Techniques Through Engineering Problem-Solving Scenarios
-# NAME: PRIYANKA S
-# REG:212224040255
+# NAME: MITHRASHREE U
+# REG:212225060154
 # DATE: 07-12-2026
 ### AI Tools Required: 
 chatgpt
